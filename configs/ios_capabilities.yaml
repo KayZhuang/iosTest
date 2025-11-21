@@ -1,0 +1,12 @@
+platformName: "iOS"
+automationName: "XCUITest"
+deviceName: "iPhone"
+udid: "00008110-00167DA1368B801E"     # 真机 UDID
+platformVersion: "26.1"               # iOS 版本，帮助 Appium 识别真机
+bundleId: "com.LightWAN"
+webDriverAgentUrl: "http://10.30.26.147:8100" # 强制走网络连接 WDA，绕过设备查找
+usePrebuiltWDA: true
+autoLaunch: false          # 避免 Appium 尝试通过 USB 安装/启动 App
+noReset: true
+newCommandTimeout: 300
+appium:useCoreDeviceManager: true  # 启用新版设备管理，支持 Wi-Fi 连接
