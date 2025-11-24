@@ -1,0 +1,157 @@
+2025-11-24 11:11:34 +08:00: [38;5;112m[Appium][0m Welcome to Appium v3.1.0 (REV 977563e97ddc66facf3a8e31c6cff01d236f09bd)
+2025-11-24 11:11:34 +08:00: [38;5;112m[Appium][0m Non-default server args:
+2025-11-24 11:11:34 +08:00: [38;5;112m[Appium][0m { address: [32m'127.0.0.1'[39m }
+2025-11-24 11:11:34 +08:00: [38;5;112m[Appium][0m The autodetected Appium home path: /Users/kai/.appium
+2025-11-24 11:11:34 +08:00: [38;5;112m[Appium][0m Attempting to load driver xcuitest...
+2025-11-24 11:11:34 +08:00: [38;5;112m[Appium][0m Requiring driver at /Users/kai/.appium/node_modules/appium-xcuitest-driver/build/index.js
+2025-11-24 11:11:35 +08:00: [38;5;112m[Appium][0m XCUITestDriver has been successfully loaded in 0.560s
+2025-11-24 11:11:35 +08:00: [38;5;112m[Appium][0m Appium REST http interface listener started on http://127.0.0.1:4723
+2025-11-24 11:11:35 +08:00: [38;5;112m[Appium][0m Available drivers:
+2025-11-24 11:11:35 +08:00: [38;5;112m[Appium][0m   - xcuitest@10.5.1 (automationName 'XCUITest')
+2025-11-24 11:11:35 +08:00: [38;5;112m[Appium][0m No plugins have been installed. Use the "appium plugin" command to install the one(s) you want to use.
+2025-11-24 11:12:05 +08:00: [38;5;86m[HTTP][0m Request idempotency key: 7fe602ee-7a68-42f5-825b-38b474891511
+2025-11-24 11:12:05 +08:00: [38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session[39m [90m{"capabilities":{"firstMatch":[{}],"alwaysMatch":{"platformName":"iOS","appium:automationName":"XCUITest","appium:deviceName":"iPhone","appium:udid":"00008110-00167DA1368B801E","appium:platformVersion":"26.1","appium:bundleId":"com.LightWAN","appium:webDriverAgentUrl":"http://10.30.26.147:8100","appium:usePrebuiltWDA":true,"appium:autoLaunch":false,"appium:noReset":true,"appium:newCommandTimeout":300,"appium:useCoreDeviceManager":true}}}[39m
+2025-11-24 11:12:05 +08:00: [38;5;69m[AppiumDriver@a5a2][0m Calling AppiumDriver.createSession() with args: [{"firstMatch":[{}],"alwaysMatch":{"platformName":"iOS","appium:automationName":"XCUITest","appium:deviceName":"iPhone","appium:udid":"00008110-00167DA1368B801E","appium:platformVersion":"26.1","appium:bundleId":"com.LightWAN","appium:webDriverAgentUrl":"http://10.30.26.147:8100","appium:usePrebuiltWDA":true,"appium:autoLaunch":false,"appium:noReset":true,"appium:newCommandTimeout":300,"appium:useCoreDeviceManager":true}},{"firstMatch":[{}],"alwaysMatch":{"platformName":"iOS","appium:automationName":"XCUITest","appium:deviceName":"iPhone","appium:udid":"00008110-00167DA1368B801E","appium:platformVersion":"26.1","appium:bundleId":"com.LightWAN","appium:webDriverAgentUrl":"http://10.30.26.147:8100","appium:usePrebuiltWDA":true,"appium:autoLaunch":false,"appium:noReset":true,"appium:newCommandTimeout":300,"appium:useCoreDeviceManager":true}},{"firstMatch":[{}],"alwaysMatch":{"platformName":"iOS","appium:automationName":"XCUITest","appium:deviceName":"iPhone","appium:udid":"00008110-00167DA1368B801E","appium:p...
+2025-11-24 11:12:05 +08:00: [38;5;69m[AppiumDriver@a5a2][0m Event 'newSessionRequested' logged at 1763953925833 (11:12:05 GMT+0800 (China Standard Time))
+2025-11-24 11:12:05 +08:00: [38;5;112m[Appium][0m Attempting to find matching driver for automationName 'XCUITest' and platformName 'iOS'
+2025-11-24 11:12:05 +08:00: [38;5;112m[Appium][0m The 'xcuitest' driver was installed and matched caps.
+2025-11-24 11:12:05 +08:00: [38;5;112m[Appium][0m Will require it at /Users/kai/.appium/node_modules/appium-xcuitest-driver
+2025-11-24 11:12:05 +08:00: [38;5;112m[Appium][0m Requiring driver at /Users/kai/.appium/node_modules/appium-xcuitest-driver/build/index.js
+2025-11-24 11:12:05 +08:00: [38;5;69m[AppiumDriver@a5a2][0m Appium v3.1.0 creating new XCUITestDriver (v10.5.1) session
+2025-11-24 11:12:05 +08:00: [38;5;69m[AppiumDriver@a5a2][0m Checking BaseDriver versions for Appium and XCUITestDriver
+2025-11-24 11:12:05 +08:00: [38;5;69m[AppiumDriver@a5a2][0m Appium's BaseDriver version is 10.1.0
+2025-11-24 11:12:05 +08:00: [38;5;69m[AppiumDriver@a5a2][0m XCUITestDriver's BaseDriver version is 10.1.0
+2025-11-24 11:12:05 +08:00: [38;5;29m[XCUITestDriver@8ec0][0m 
+2025-11-24 11:12:05 +08:00: [38;5;29m[XCUITestDriver@8ec0][0m Creating session with W3C capabilities: {
+2025-11-24 11:12:05 +08:00:   "alwaysMatch": {
+2025-11-24 11:12:05 +08:00:     "platformName": "iOS",
+2025-11-24 11:12:05 +08:00:     "appium:automationName": "XCUITest",
+2025-11-24 11:12:05 +08:00:     "appium:deviceName": "iPhone",
+2025-11-24 11:12:05 +08:00:     "appium:udid": "00008110-00167DA1368B801E",
+2025-11-24 11:12:05 +08:00:     "appium:platformVersion": "26.1",
+2025-11-24 11:12:05 +08:00:     "appium:bundleId": "com.LightWAN",
+2025-11-24 11:12:05 +08:00:     "appium:webDriverAgentUrl": "http://10.30.26.147:8100",
+2025-11-24 11:12:05 +08:00:     "appium:usePrebuiltWDA": true,
+2025-11-24 11:12:05 +08:00:     "appium:autoLaunch": false,
+2025-11-24 11:12:05 +08:00:     "appium:noReset": true,
+2025-11-24 11:12:05 +08:00:     "appium:newCommandTimeout": 300,
+2025-11-24 11:12:05 +08:00:     "appium:useCoreDeviceManager": true
+2025-11-24 11:12:05 +08:00:   },
+2025-11-24 11:12:05 +08:00:   "firstMatch": [
+2025-11-24 11:12:05 +08:00:     {}
+2025-11-24 11:12:05 +08:00:   ]
+2025-11-24 11:12:05 +08:00: }
+2025-11-24 11:12:05 +08:00: [38;5;29m[XCUITestDriver@8ec0][0m The following provided capabilities were not recognized by this driver:
+2025-11-24 11:12:05 +08:00: [38;5;29m[XCUITestDriver@8ec0][0m   useCoreDeviceManager
+2025-11-24 11:12:05 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Session created with session id: d4302669-60d5-483e-aa94-c197f5f9c084
+2025-11-24 11:12:05 +08:00: [38;5;230m[d4302669][0m[38;5;135m[XCUITest][0m Current user: 'kai'
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Skipping checking of the real devices availability since the session specifies appium:webDriverAgentUrl
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Creating iDevice object with udid '00008110-00167DA1368B801E'
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Determining device to run tests on: udid: '00008110-00167DA1368B801E', real device: true
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Event 'xcodeDetailsRetrieved' logged at 1763953926513 (11:12:06 GMT+0800 (China Standard Time))
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Event 'appConfigured' logged at 1763953926513 (11:12:06 GMT+0800 (China Standard Time))
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Event 'resetStarted' logged at 1763953926513 (11:12:06 GMT+0800 (China Standard Time))
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Reset: fullReset not set. Leaving as is
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Event 'resetComplete' logged at 1763953926513 (11:12:06 GMT+0800 (China Standard Time))
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Using WDA path: '/Users/kai/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent'
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Using WDA agent: '/Users/kai/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent/WebDriverAgent.xcodeproj'
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m The pyidevice tool is not present in PATH. Skipping crash logs collection for real devices.
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Event 'logCaptureStarted' logged at 1763953926646 (11:12:06 GMT+0800 (China Standard Time))
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Setting up real device
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;23m[DevCon Factory][0m Requesting connection for device 00008110-00167DA1368B801E on local port 8100
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;23m[DevCon Factory][0m Cached connections count: 0
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;23m[DevCon Factory][0m Successfully requested the connection for 00008110-00167DA1368B801E:8100
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Starting WebDriverAgent initialization with the synchronization key 'XCUITestDriver'
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Trying to start WebDriverAgent once since at least one of webDriverAgentUrl,usePreinstalledWDA capabilities is provided
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Event 'wdaStartAttempted' logged at 1763953926813 (11:12:06 GMT+0800 (China Standard Time))
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Using provided WebdriverAgent at 'http://10.30.26.147:8100'
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m JWProxy options: {"scheme":"http","server":"10.30.26.147","port":8100,"base":"","timeout":240000,"keepAlive":true,"reqBasePath":"","sessionId":null}
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m NoSessionProxy options: {"scheme":"http","server":"10.30.26.147","port":8100,"base":"","timeout":240000,"keepAlive":true,"reqBasePath":"","sessionId":null}
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;151m[WD Proxy][0m NoSessionProxy options: {"server":"10.30.26.147","port":"8100","base":"","timeout":3000,"scheme":"http","reqBasePath":"","sessionId":null}
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;151m[WD Proxy][0m Matched '/status' to command name 'getStatus'
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;151m[WD Proxy][0m Proxying [GET /status] to [GET http://10.30.26.147:8100/status] with no body
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;151m[WD Proxy][0m Got response with status 200: {"value":{"build":{"version":"10.2.2","time":"Nov 18 2025 11:08:53","productBundleIdentifier":"com.facebook.WebDriverAgentRunner"},"os":{"testmanagerdVersion":65535,"name":"iOS","sdkVersion":"26.1","version":"26.1"},"device":"iphone","ios":{"ip":"10.30.26.147"},"message":"WebDriverAgent is ready to accept commands","state":"success","ready":true},"sessionId":null}
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Event 'wdaSessionAttempted' logged at 1763953926930 (11:12:06 GMT+0800 (China Standard Time))
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Sending createSession command to WDA
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Matched '/session' to command name 'createSession'
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Proxying [POST /session] to [POST http://10.30.26.147:8100/session] with body: {"capabilities":{"firstMatch":[{"arguments":[],"environment":{},"eventloopIdleDelaySec":0,"shouldWaitForQuiescence":true,"shouldUseTestManagerForVisibilityDetection":false,"maxTypingFrequency":60,"shouldUseSingletonTestManager":true,"shouldTerminateApp":false,"forceAppLaunch":false,"useNativeCachingStrategy":true,"forceSimulatorSoftwareKeyboardPresence":true}],"alwaysMatch":{}}}
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Got response with status 200: {"value":{"sessionId":"ADA5BD9D-3E72-47C8-9C59-FB4220BB0629","capabilities":{"sdkVersion":"26.1","device":"iphone"}},"sessionId":"ADA5BD9D-3E72-47C8-9C59-FB4220BB0629"}
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Determined the downstream protocol as 'W3C'
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m WDA session startup took 43ms
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Event 'wdaSessionStarted' logged at 1763953926974 (11:12:06 GMT+0800 (China Standard Time))
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m WebDriverAgent version: '10.2.2'
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Event 'wdaStarted' logged at 1763953926974 (11:12:06 GMT+0800 (China Standard Time))
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;123m[BaseDriver][0m The value of 'elementResponseAttributes' setting did not change. Skipping the update for it
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;123m[BaseDriver][0m The value of 'shouldUseCompactResponses' setting did not change. Skipping the update for it
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Forwarding MJPEG server port 9100 to local port 9100
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;23m[DevCon Factory][0m Requesting connection for device 00008110-00167DA1368B801E on local port 9100, device port 9100
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;23m[DevCon Factory][0m Cached connections count: 1
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;23m[DevCon Factory][0m Successfully requested the connection for 00008110-00167DA1368B801E:9100
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;69m[AppiumDriver@a5a2][0m New XCUITestDriver session created successfully, session d4302669-60d5-483e-aa94-c197f5f9c084 added to master session list
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;69m[AppiumDriver@a5a2][0m Event 'newSessionStarted' logged at 1763953926976 (11:12:06 GMT+0800 (China Standard Time))
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Cached the protocol value 'W3C' for the new session d4302669-60d5-483e-aa94-c197f5f9c084
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Responding to client with driver.createSession() result: {"capabilities":{"webStorageEnabled":false,"locationContextEnabled":false,"browserName":"","platform":"MAC","javascriptEnabled":true,"databaseEnabled":false,"takesScreenshot":true,"networkConnectionEnabled":false,"platformName":"iOS","automationName":"XCUITest","deviceName":"iPhone","udid":"00008110-00167DA1368B801E","platformVersion":"26.1","bundleId":"com.LightWAN","webDriverAgentUrl":"http://10.30.26.147:8100","usePrebuiltWDA":true,"autoLaunch":false,"noReset":true,"newCommandTimeout":300,"useCoreDeviceManager":true}}
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;86m[HTTP][0m [37m<-- POST /session [39m[32m200[39m [90m1146 ms - 587[39m [90m[39m
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/d4302669-60d5-483e-aa94-c197f5f9c084/execute/sync[39m [90m{"script":"mobile: activateApp","args":[{"appId":"com.LightWAN","bundleId":"com.LightWAN"}]}[39m
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Calling AppiumDriver.execute() with args: ["mobile: activateApp",[{"appId":"com.LightWAN","bundleId":"com.LightWAN"}],"d4302669-60d5-483e-aa94-c197f5f9c084"]
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Executing command 'execute'
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;123m[BaseDriver][0m The following arguments are not known and will be ignored: appId
+2025-11-24 11:12:06 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Proxying [POST /wda/apps/activate] to [POST http://10.30.26.147:8100/session/ADA5BD9D-3E72-47C8-9C59-FB4220BB0629/wda/apps/activate] with body: {"bundleId":"com.LightWAN"}
+2025-11-24 11:12:07 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Got response with status 200: {"value":null,"sessionId":"ADA5BD9D-3E72-47C8-9C59-FB4220BB0629"}
+2025-11-24 11:12:07 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Responding to client with driver.execute() result: null
+2025-11-24 11:12:07 +08:00: [38;5;230m[d4302669][0m[38;5;86m[HTTP][0m [37m<-- POST /session/d4302669-60d5-483e-aa94-c197f5f9c084/execute/sync [39m[32m200[39m [90m217 ms - 14[39m [90m[39m
+2025-11-24 11:12:10 +08:00: [38;5;230m[d4302669][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/d4302669-60d5-483e-aa94-c197f5f9c084/elements[39m [90m{"using":"accessibility id","value":"连接"}[39m
+2025-11-24 11:12:10 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Calling AppiumDriver.findElements() with args: ["accessibility id","连接","d4302669-60d5-483e-aa94-c197f5f9c084"]
+2025-11-24 11:12:10 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Executing command 'findElements'
+2025-11-24 11:12:10 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+2025-11-24 11:12:10 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Waiting up to 0 ms for condition
+2025-11-24 11:12:10 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Matched '/elements' to command name 'findElements'
+2025-11-24 11:12:10 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Proxying [POST /elements] to [POST http://10.30.26.147:8100/session/ADA5BD9D-3E72-47C8-9C59-FB4220BB0629/elements] with body: {"using":"accessibility id","value":"连接"}
+2025-11-24 11:12:10 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Got response with status 200: {"value":[{"ELEMENT":"29000000-0000-0000-F601-000000000000","element-6066-11e4-a52e-4f735466cecf":"29000000-0000-0000-F601-000000000000"},{"ELEMENT":"37000000-0000-0000-F601-000000000000","element-6066-11e4-a52e-4f735466cecf":"37000000-0000-0000-F601-000000000000"}],"sessionId":"ADA5BD9D-3E72-47C8-9C59-FB4220BB0629"}
+2025-11-24 11:12:10 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Responding to client with driver.findElements() result: [{"element-6066-11e4-a52e-4f735466cecf":"29000000-0000-0000-F601-000000000000","ELEMENT":"29000000-0000-0000-F601-000000000000"},{"element-6066-11e4-a52e-4f735466cecf":"37000000-0000-0000-F601-000000000000","ELEMENT":"37000000-0000-0000-F601-000000000000"}]
+2025-11-24 11:12:10 +08:00: [38;5;230m[d4302669][0m[38;5;86m[HTTP][0m [37m<-- POST /session/d4302669-60d5-483e-aa94-c197f5f9c084/elements [39m[32m200[39m [90m338 ms - 267[39m [90m[39m
+2025-11-24 11:12:10 +08:00: [38;5;230m[d4302669][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/d4302669-60d5-483e-aa94-c197f5f9c084/elements[39m [90m{"using":"accessibility id","value":"连接"}[39m
+2025-11-24 11:12:10 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Calling AppiumDriver.findElements() with args: ["accessibility id","连接","d4302669-60d5-483e-aa94-c197f5f9c084"]
+2025-11-24 11:12:10 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Executing command 'findElements'
+2025-11-24 11:12:10 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Valid locator strategies for this request: xpath, id, name, class name, -ios predicate string, -ios class chain, accessibility id, css selector
+2025-11-24 11:12:10 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Waiting up to 0 ms for condition
+2025-11-24 11:12:10 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Matched '/elements' to command name 'findElements'
+2025-11-24 11:12:10 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Proxying [POST /elements] to [POST http://10.30.26.147:8100/session/ADA5BD9D-3E72-47C8-9C59-FB4220BB0629/elements] with body: {"using":"accessibility id","value":"连接"}
+2025-11-24 11:12:10 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Got response with status 200: {"value":[{"ELEMENT":"29000000-0000-0000-F601-000000000000","element-6066-11e4-a52e-4f735466cecf":"29000000-0000-0000-F601-000000000000"},{"ELEMENT":"37000000-0000-0000-F601-000000000000","element-6066-11e4-a52e-4f735466cecf":"37000000-0000-0000-F601-000000000000"}],"sessionId":"ADA5BD9D-3E72-47C8-9C59-FB4220BB0629"}
+2025-11-24 11:12:10 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Responding to client with driver.findElements() result: [{"element-6066-11e4-a52e-4f735466cecf":"29000000-0000-0000-F601-000000000000","ELEMENT":"29000000-0000-0000-F601-000000000000"},{"element-6066-11e4-a52e-4f735466cecf":"37000000-0000-0000-F601-000000000000","ELEMENT":"37000000-0000-0000-F601-000000000000"}]
+2025-11-24 11:12:10 +08:00: [38;5;230m[d4302669][0m[38;5;86m[HTTP][0m [37m<-- POST /session/d4302669-60d5-483e-aa94-c197f5f9c084/elements [39m[32m200[39m [90m248 ms - 267[39m [90m[39m
+2025-11-24 11:12:10 +08:00: [38;5;230m[d4302669][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/d4302669-60d5-483e-aa94-c197f5f9c084/element/29000000-0000-0000-F601-000000000000/click[39m [90m{}[39m
+2025-11-24 11:12:10 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Driver proxy active, passing request on via HTTP proxy
+2025-11-24 11:12:10 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Executing command 'proxyReqRes'
+2025-11-24 11:12:10 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Matched '/session/d4302669-60d5-483e-aa94-c197f5f9c084/element/29000000-0000-0000-F601-000000000000/click' to command name 'click'
+2025-11-24 11:12:10 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Proxying [POST /session/d4302669-60d5-483e-aa94-c197f5f9c084/element/29000000-0000-0000-F601-000000000000/click] to [POST http://10.30.26.147:8100/session/ADA5BD9D-3E72-47C8-9C59-FB4220BB0629/element/29000000-0000-0000-F601-000000000000/click] with body: {}
+2025-11-24 11:12:11 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Got response with status 200: {"value":null,"sessionId":"ADA5BD9D-3E72-47C8-9C59-FB4220BB0629"}
+2025-11-24 11:12:11 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Replacing sessionId ADA5BD9D-3E72-47C8-9C59-FB4220BB0629 with d4302669-60d5-483e-aa94-c197f5f9c084
+2025-11-24 11:12:11 +08:00: [38;5;230m[d4302669][0m[38;5;86m[HTTP][0m [37m<-- POST /session/d4302669-60d5-483e-aa94-c197f5f9c084/element/29000000-0000-0000-F601-000000000000/click [39m[32m200[39m [90m582 ms - 14[39m [90m[39m
+2025-11-24 11:12:11 +08:00: [38;5;230m[d4302669][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/session/d4302669-60d5-483e-aa94-c197f5f9c084/screenshot[39m [90m[39m
+2025-11-24 11:12:11 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Calling AppiumDriver.getScreenshot() with args: ["d4302669-60d5-483e-aa94-c197f5f9c084"]
+2025-11-24 11:12:11 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Executing command 'getScreenshot'
+2025-11-24 11:12:11 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Taking screenshot with WDA
+2025-11-24 11:12:11 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Matched '/screenshot' to command name 'getScreenshot'
+2025-11-24 11:12:11 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Proxying [GET /screenshot] to [GET http://10.30.26.147:8100/session/ADA5BD9D-3E72-47C8-9C59-FB4220BB0629/screenshot] with no body
+2025-11-24 11:12:11 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Got response with status 200: {"value":"iVBORw0KGgoAAAANSUhEUgAABJIAAAnkCAIAAADZI9xUAAAAAXNSR0IArs4c6QAAAIRlWElmTU0AKgAAAAgABQESAAMAAAABAAEAAAEaAAUAAAABAAAASgEbAAUAAAABAAAAUgEoAAMAAAABAAIAAIdpAAQAAAABAAAAWgAAAAAAAABIAAAAAQAAAEgAAAABAAOgAQADAAAAAQABAACgAgAEAAAAAQAABJKgAwAEAAAAAQAACeQAAAAAOMw3jQAAAAlwSFlzAAALEwAACxMBAJqcGAAAABxpRE9UAAAAAgAAAAAAAATyAAAAKAAABPIAAATyAAP29a9YAfMAAEAASURBVHgB7H0HuCZHdeUzEjK2CUuwsc0asEkSyjOjCAhwwN61d9e7BmzABuQAZteYXeMMJieTgySiCQYkQGmkUUbSCCFAZIQRiJxEkBEIBLICmnl7qk7V6dvV/f/z4rx05uuv53Z19e3q0+eeqtvVf7+ZX92+s1kefOFsV3LhjgddVCr0yi/aUepcmIzeLjpUBfs3PpkDPZKIHuaP46svET2eWH/64LRia3yMj/sX9y8hCqyfaWiqAUZAhkNW42N8OnqszfHnTLqFuenk9K9dNPvgC3f82vadMFgS16OFvQo4cPtOZHpNbKiO/RsfkWFoJOKZP4OeRkAZH0ExahifUVhUaHwExahhfEZhUaHxERSjhvEZhUWFxkdQjBrGZxQWFRofQjHT5Wz9vBPJG3eVBCzvzUlXSOeY73E9aaypvdlQOmf/hYvGRwiMUkh7zR/jkx4qWX/S6w/WT+tn6bulkNYH60OVR+uD9cH6kDvKPGDIIrlu8pc82ya5x7U1fUB/M42ZcgmNJA312N5wiqOKukt10rHhkFTe37T/BpBm0/g0gDSbxqcBpNk0Pg0gzabxaQBpNo1PA0izaXwaQJpN49MA0mwanwaQZtP4NIA0m8anAaTZXDf4pLSND2bSJcVEiwlVXre7YjXaF+5AHYJSKocD7R/sMT4...
+2025-11-24 11:12:11 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Responding to client with driver.getScreenshot() result: "iVBORw0KGgoAAAANSUhEUgAABJIAAAnkCAIAAADZI9xUAAAAAXNSR0IArs4c6QAAAIRlWElmTU0AKgAAAAgABQESAAMAAAABAAEAAAEaAAUAAAABAAAASgEbAAUAAAABAAAAUgEoAAMAAAABAAIAAIdpAAQAAAABAAAAWgAAAAAAAABIAAAAAQAAAEgAAAABAAOgAQADAAAAAQABAACgAgAEAAAAAQAABJKgAwAEAAAAAQAACeQAAAAAOMw3jQAAAAlwSFlzAAALEwAACxMBAJqcGAAAABxpRE9UAAAAAgAAAAAAAATyAAAAKAAABPIAAATyAAP29a9YAfMAAEAASURBVHgB7H0HuCZHdeUzEjK2CUuwsc0asEkSyjOjCAhwwN61d9e7BmzABuQAZteYXeMMJieTgySiCQYkQGmkUUbSCCFAZIQRiJxEkBEIBLICmnl7qk7V6dvV/f/z4rx05uuv53Z19e3q0+eeqtvVf7+ZX92+s1kefOFsV3LhjgddVCr0yi/aUepcmIzeLjpUBfs3PpkDPZKIHuaP46svET2eWH/64LRia3yMj/sX9y8hCqyfaWiqAUZAhkNW42N8OnqszfHnTLqFuenk9K9dNPvgC3f82vadMFgS16OFvQo4cPtOZHpNbKiO/RsfkWFoJOKZP4OeRkAZH0ExahifUVhUaHwExahhfEZhUaHxERSjhvEZhUWFxkdQjBrGZxQWFRofQjHT5Wz9vBPJG3eVBCzvzUlXSOeY73E9aaypvdlQOmf/hYvGRwiMUkh7zR/jkx4qWX/S6w/WT+tn6bulkNYH60OVR+uD9cH6kDvKPGDIIrlu8pc82ya5x7U1fUB/M42ZcgmNJA312N5wiqOKukt10rHhkFTe37T/BpBm0/g0gDSbxqcBpNk0Pg0gzabxaQBpNo1PA0izaXwaQJpN49MA0mwanwaQZtP4NIA0m8anAaTZXDf4pLSND2bSJcVEiwlVXre7YjXaF+5AHYJSKocD7R/sMT49djUUMj4N...
+2025-11-24 11:12:11 +08:00: [38;5;230m[d4302669][0m[38;5;86m[HTTP][0m [37m<-- GET /session/d4302669-60d5-483e-aa94-c197f5f9c084/screenshot [39m[32m200[39m [90m368 ms - 409568[39m [90m[39m
+2025-11-24 11:12:14 +08:00: [38;5;230m[d4302669][0m[38;5;86m[HTTP][0m [37m-->[39m [37mDELETE[39m [37m/session/d4302669-60d5-483e-aa94-c197f5f9c084[39m [90m[39m
+2025-11-24 11:12:14 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Calling AppiumDriver.deleteSession() with args: ["d4302669-60d5-483e-aa94-c197f5f9c084"]
+2025-11-24 11:12:14 +08:00: [38;5;230m[d4302669][0m[38;5;69m[AppiumDriver@a5a2][0m Event 'quitSessionRequested' logged at 1763953934780 (11:12:14 GMT+0800 (China Standard Time))
+2025-11-24 11:12:14 +08:00: [38;5;230m[d4302669][0m[38;5;69m[AppiumDriver@a5a2][0m Removing session d4302669-60d5-483e-aa94-c197f5f9c084 from our master session list
+2025-11-24 11:12:14 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Proxying [DELETE /session/d4302669-60d5-483e-aa94-c197f5f9c084] to [DELETE http://10.30.26.147:8100/session/ADA5BD9D-3E72-47C8-9C59-FB4220BB0629] with no body
+2025-11-24 11:12:14 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Got response with status 200: {"value":null,"sessionId":null}
+2025-11-24 11:12:14 +08:00: [38;5;230m[d4302669][0m[38;5;29m[XCUITestDriver@8ec0][0m Do not stop xcodebuild nor XCTest session since the WDA session is managed by outside this driver.
+2025-11-24 11:12:14 +08:00: [38;5;230m[d4302669][0m[38;5;23m[DevCon Factory][0m Releasing connections for 00008110-00167DA1368B801E device on any port number
+2025-11-24 11:12:14 +08:00: [38;5;230m[d4302669][0m[38;5;23m[DevCon Factory][0m Found cached connections to release: ["00008110-00167DA1368B801E:8100","00008110-00167DA1368B801E:9100"]
+2025-11-24 11:12:14 +08:00: [38;5;230m[d4302669][0m[38;5;23m[DevCon Factory][0m Releasing the listener for '00008110-00167DA1368B801E:9100'
+2025-11-24 11:12:14 +08:00: [38;5;230m[d4302669][0m[38;5;131m[iProxy@00008110:9100][0m Closing the connection
+2025-11-24 11:12:14 +08:00: [38;5;230m[d4302669][0m[38;5;23m[DevCon Factory][0m Cached connections count: 0
+2025-11-24 11:12:14 +08:00: [38;5;230m[d4302669][0m[38;5;131m[iProxy@00008110:9100][0m The connection has been closed
+2025-11-24 11:12:14 +08:00: [38;5;230m[d4302669][0m[38;5;69m[AppiumDriver@a5a2][0m Event 'quitSessionFinished' logged at 1763953934812 (11:12:14 GMT+0800 (China Standard Time))
+2025-11-24 11:12:14 +08:00: [38;5;230m[d4302669][0m[38;5;69m[AppiumDriver@a5a2][0m Received response: null
+2025-11-24 11:12:14 +08:00: [38;5;230m[d4302669][0m[38;5;69m[AppiumDriver@a5a2][0m But deleting session, so not returning
+2025-11-24 11:12:14 +08:00: [38;5;230m[d4302669][0m[38;5;69m[AppiumDriver@a5a2][0m Responding to client with driver.deleteSession() result: null
+2025-11-24 11:12:14 +08:00: [38;5;230m[d4302669][0m[38;5;86m[HTTP][0m [37m<-- DELETE /session/d4302669-60d5-483e-aa94-c197f5f9c084 [39m[32m200[39m [90m34 ms - 14[39m [90m[39m
